@@ -1,4 +1,4 @@
-If you have write access to the repository, you can update your personal information at the website by directly editing on GitHub. For now, please do NOT make any forks to this repository.
+If you have write access to the repository, you can update your personal information at the website by directly editing on GitHub. If you don't have access, please send an email to us. For now, please do NOT make any forks to this repository.
 
 The data for our people page is located at `_data/people.yml`.
 
