@@ -7,7 +7,7 @@ Each entry has the following format:
     - name: "Firstname Lastname"
       display: "Firstname Lastname"
       photo: firstname_lastname.jpg
-      description: "A short sentence within 30 words to describe yourself (e.g., your research interests)."
+      description: "A short sentence of 10 to 20 words to describe yourself (e.g., your research interests)."
       website: Your website full URL, optional
       role: faculty / research_scientist / phd_student / master_student / visitor
       alumni: yes / no (or leave out)
